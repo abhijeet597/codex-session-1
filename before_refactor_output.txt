@@ -1,0 +1,18 @@
+units:
+  count: 19
+  mean: 13.210526
+  standard deviation: 8.657553
+  minimum: 2.000000
+  median: 12.000000
+  maximum: 31.000000
+  missing values: 1
+revenue:
+  count: 19
+  mean: 782.764737
+  standard deviation: 379.826124
+  minimum: 399.840000
+  median: 649.870000
+  maximum: 1799.940000
+  missing values: 1
+--- missing.csv ---
+Error: [Errno 2] No such file or directory: 'missing.csv'
